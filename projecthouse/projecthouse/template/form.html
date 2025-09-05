@@ -1,0 +1,176 @@
+{% extends 'main.html' %}
+
+<title>{% block title %}Home{% endblock title %}</title>
+
+{% block content %}
+
+<h2 class="text-center mt-5 mb-5">AI พยากรณ์ราคาบ้าน</h2>
+<h5>
+  <form class="row g-3" action="" method="POST">
+    {% csrf_token %}
+    <div class="d-flex flex-wrap justify-content-center mx-5">
+      <div class="col-md-3 mx-3">
+        <div class="text-center"><label for="fname">sqft_living15</label></div>
+        <input
+          type="float"
+          class="form-control mb-3"
+          name="sqft_living15"
+          required
+          placeholder="sqft_living15"
+        />
+      </div>
+
+      <div class="col-md-3 mx-3">
+        <div class="text-center"><label for="fname">long</label></div>
+        <input
+          type="float"
+          class="form-control"
+          name="long"
+          required
+          placeholder="long"
+        />
+      </div>
+
+      <div class="col-md-3 mx-3">
+        <div class="text-center"><label for="fname"></label></div>
+        <input
+          type="float"
+          class="form-control"
+          name="Tobacco"
+          required
+          placeholder="Tobacco"
+        />
+      </div>
+
+      <div class="col-md-3 mx-3">
+        <div class="text-center"><label for="fname">Alcohol</label></div>
+        <input
+          type="float"
+          class="form-control mb-3"
+          name="Alcohol"
+          required
+          placeholder="Alcohol"
+        />
+      </div>
+
+      <div class="col-md-3 mx-3">
+        <div class="text-center"><label for="fname">zipcode</label></div>
+        <input
+          type="float"
+          class="form-control"
+          name="zipcode"
+          required
+          placeholder="zipcode"
+        />
+      </div>
+      <div class="col-md-3 mx-3">
+        <div class="text-center"><label for="fname">yr_built</label></div>
+        <input
+          type="float"
+          class="form-control"
+          name="yr_built"
+          required
+          placeholder="yr_built"
+        />
+      </div>
+
+      <div class="col-md-3 mx-3">
+        <div class="text-center"><label for="fname">sqft_above</label></div>
+        <input
+          type="float"
+          class="form-control mb-3"
+          name="sqft_above"
+          required
+          placeholder="sqft_above"
+        />
+      </div>
+
+      <div class="col-md-3 mx-3">
+        <div class="text-center"><label for="fname">PoorOral</label></div>
+        <input
+          type="float"
+          class="form-control"
+          name="PoorOral"
+          required
+          placeholder="PoorOral"
+        />
+      </div>
+
+      <div class="col-md-3 mx-3">
+        <div class="text-center"><label for="fname">condition</label></div>
+        <input
+          type="float"
+          class="form-control"
+          name="condition"
+          required
+          placeholder="condition"
+        />
+      </div>
+      <div class="col-md-3 mx-3">
+        <div class="text-center">
+          <label for="fname">floors</label>
+        </div>
+        <input
+          type="float"
+          class="form-control mb-3"
+          name="floors"
+          required
+          placeholder="floors"
+        />
+      </div>
+
+      <div class="col-md-3 mx-3">
+        <div class="text-center">
+          <label for="fname">sqft_lot</label>
+        </div>
+        <input
+          type="float"
+          class="form-control"
+          name="sqft_lot"
+          required
+          placeholder="sqft_lot"
+        />
+      </div>
+      <div class="col-md-3 mx-3">
+        <div class="text-center"><label for="fname">sqft_living</label></div>
+        <input
+          type="float"
+          class="form-control"
+          name="sqft_living"
+          required
+          placeholder="sqft_living"
+        />
+      </div>
+
+      <div class="col-md-3 mx-3">
+        <div class="text-center">
+          <label for="fname">bathrooms</label>
+        </div>
+        <input
+          type="float"
+          class="form-control mb-3"
+          name="bathrooms"
+          required
+          placeholder="bathrooms"
+        />
+      </div>
+      <div class="col-md-3 mx-3">
+        <div class="text-center">
+          <label for="fname">bedrooms</label>
+        </div>
+        <input
+          type="float"
+          class="form-control mb-3"
+          name="bedrooms"
+          required
+          placeholder="bedrooms"
+        />
+      </div>
+    </div>
+    <div>
+      <input type="submit" class="btn btn-success px-5 mb-5" />
+    </div>
+  </form>
+</h5>
+
+{% endblock %}
